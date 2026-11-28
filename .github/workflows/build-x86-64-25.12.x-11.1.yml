@@ -140,7 +140,7 @@ jobs:
           
           - 🏠 **后台地址**: ${{ github.event.inputs.custom_router_ip }}
           - 👤 **用户名**: root
-          - 🔑 **密码**: qq8864576
+          - 🔑 **密码**: 'qq8864576'
           EOF
 
           if [ "${{ github.event.inputs.include_docker }}" == "yes" ]; then
